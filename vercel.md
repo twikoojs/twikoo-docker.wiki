@@ -1,3 +1,5 @@
+### Vercel 一键部署无法选择 git scope 且无法输入 repository name 临时解决方案
+
 1. fork twikoo 仓库
 1. 在 https://vercel.com/dashboard 中点击 new project
 1. 在左侧选择刚刚 fork 的 twikoo 仓库，点击 import
